@@ -1,4 +1,4 @@
-(Analysis credit: [Brendan Harris](https://github.com/brendanjohnharris)).
+(Analysis credit: [Brendan Harris](https://github.com/brendanjohnharris) using the [_catch22_ Julia package](https://github.com/brendanjohnharris/Catch22.jl)).
 
 Although the selection framework used to generate the _catch22_ feature set included a step to reduce redundancy, it was not designed to generate an independent set of features.
 
