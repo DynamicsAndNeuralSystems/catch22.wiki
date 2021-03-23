@@ -2,6 +2,10 @@
 
 Installation instructions for Python (2 and 3), R, Matlab, and for compiling directly from C.
 
+Notes:
+- The wrappers for Matlab and Python run using either GCC or MSVC as compiler.
+- The R wrapper so far only runs using GCC and was only tested on OS X.
+
 ## Python
 
 Installation of the Python wrapper differs slightly between Python 2 and 3:
