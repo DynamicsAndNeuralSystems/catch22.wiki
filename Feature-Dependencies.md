@@ -1,5 +1,3 @@
-# Feature Dependencies
-
 (Analysis credit: [Brendan Harris](https://github.com/brendanjohnharris)).
 
 Although the selection framework used to generate the _catch22_ feature set included a step to reduce redundancy, it was not designed to generate an independent set of features.

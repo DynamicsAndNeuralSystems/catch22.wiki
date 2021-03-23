@@ -1,5 +1,3 @@
-# Installation and Testing
-
 Installation instructions for Python (2 and 3), R, Matlab, and for compiling directly from C.
 
 Notes:
