@@ -1,4 +1,7 @@
 This is a list of publications using _catch22_.
+
+## Publications
+
 _catch22_ features have been used to:
 
 - Predict anode effects in aluminium production at least 1 min in advance from TRIMET Aluminium SE Essen (TAE) time-series data.
@@ -9,3 +12,7 @@ _catch22_ features have been used to:
   - [&#x1F4D9; arXiv preprint (2020)](https://arxiv.org/abs/2011.10545).
 - Classify exoplanets using _catch22_ features extracted from their light curves.
   - [&#x1F4D9; Student dissertation (2019)](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-385690).
+
+## Tutorials
+
+- Using _catch22_ features in [sktime](https://nbviewer.jupyter.org/github/alan-turing-institute/sktime/blob/main/examples/catch22.ipynb).
