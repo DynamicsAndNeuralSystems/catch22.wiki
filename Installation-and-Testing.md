@@ -64,8 +64,14 @@ catch22_all(tsData)
 
 ## R
 
-This assumes your have `R` installed and the package `Rcpp` is available.
-Clang is required.
+### Rcatch22
+
+The recommended way to compute catch22 features in R is by using the native R package, Rcatch22, downloadable from CRAN, and available on [the Rcatch22 Github repository](https://github.com/hendersontrent/Rcatch22).
+
+### Manual build
+
+You may also compute catch22 features from R yourself.
+This assumes your have `R` installed, the package `Rcpp` is available, and Clang is required.
 
 Copy all `.c`- and `.h`-files from `./C` to `./wrap_R/catch22/src`.
 Then go to the directory `./wrap_R` and run the following two lines while replacing `x.y` by the current version number
@@ -88,6 +94,10 @@ library(catch22)
 catch22_out = catch22_all(tsData);
 print(catch22_out)
 ```
+
+## Julia
+
+Julia users can use [this Julia package](https://github.com/brendanjohnharris/Catch22.jl) to evaluate the _catch22_ feature set.
 
 ## Matlab
 
