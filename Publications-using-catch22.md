@@ -1,13 +1,16 @@
 This is a list of publications using _catch22_.
+Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a paper of yours!
 
 ## Publications
 
 _catch22_ features have been used to:
 
+https://doi.org/10.5194/bg-18-4059-2021
+
 - Predict anode effects in aluminium production at least 1 min in advance from TRIMET Aluminium SE Essen (TAE) time-series data.
   - [&#x1F4D7; Applied Sciences (2021)](https://doi.org/10.3390/app10249050).
-- Understand influences on tree motion.
-  - [&#x1F4D9; Biogeosciences (2020)](https://doi.org/10.5194/bg-2020-427).
+- Understand influences on the dynamics of tree motion.
+  - [&#x1F4D9; Biogeosciences (2021)](https://doi.org/10.5194/bg-18-4059-2021).
 - Perform meta-learning for time-series forecasting using 390 time-series features (including _catch22_).
   - [&#x1F4D9; arXiv preprint (2020)](https://arxiv.org/abs/2011.10545).
 - Classify exoplanets using _catch22_ features extracted from their light curves.
