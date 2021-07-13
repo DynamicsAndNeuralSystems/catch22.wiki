@@ -5,6 +5,8 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have been used to:
 
+- Estimate objective pain intensity using _catch22_ features computed from physiological sensors, paving the way for developing a wearable pain measurement device.
+  - [&#x1F4D7; PLoS ONE (2021)](https://doi.org/10.1371/journal.pone.0254108).
 - Predict anode effects in aluminium production at least 1 min in advance from TRIMET Aluminium SE Essen (TAE) time-series data.
   - [&#x1F4D7; Applied Sciences (2021)](https://doi.org/10.3390/app10249050).
 - Understand influences on the dynamics of tree motion.
