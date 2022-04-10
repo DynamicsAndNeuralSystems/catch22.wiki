@@ -2,7 +2,8 @@ Installation instructions for Python (2 and 3), R, Matlab, and for compiling dir
 
 Notes:
 - The wrappers for Matlab and Python run using either GCC or MSVC as compiler.
-- The R wrapper so far only runs using GCC and was only tested on OS X.
+- For use in R, we recommend [Rcatch22](https://github.com/hendersontrent/Rcatch22) on CRAN.
+- For use in Julia, we recommend [catch22.jl](https://github.com/brendanjohnharris/Catch22.jl).
 
 ## Python
 
@@ -70,7 +71,7 @@ The recommended way to compute catch22 features in R is by using the native R pa
 
 ### Manual build
 
-You may also compute catch22 features from R yourself.
+You may also compute catch22 features from R yourself, but note that this R wrapper only runs using GCC and was only tested on OS X. 
 This assumes your have `R` installed, the package `Rcpp` is available, and Clang is required.
 
 Copy all `.c`- and `.h`-files from `./C` to `./wrap_R/catch22/src`.
