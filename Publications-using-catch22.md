@@ -5,6 +5,7 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have been used to:
 
+- Predict behavioral change from physiological signals. [&#x1F4D7; sensors (2022)](https://doi.org/10.3390/s22093468).
 - Detect anomalies in cloud services, where using _catch22_ resulted in the highest performance. [&#x1F4D7; IoT (2022)](https://doi.org/10.3390/iot3010008).
 - Quantify consumer wearable time series in free-living states to predict cardiometabolic disease risk. [&#x1F4D9; medRxiv preprint (2021)](https://doi.org/10.1101/2021.10.29.21265547 ).
 - Capture meaningful properties of financial time series (performance is lower than using domain features). [&#x1F4D9; Working Papers REM](https://EconPapers.repec.org/RePEc:ise:remwps:wp01852021).
