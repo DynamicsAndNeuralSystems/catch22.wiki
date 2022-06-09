@@ -67,7 +67,7 @@ catch22_all(tsData)
 
 ### Rcatch22
 
-The recommended way to compute catch22 features in R is by using the native R package, `Rcatch22`, downloadable from CRAN, and is available on [the Rcatch22 Github repository](https://github.com/hendersontrent/Rcatch22). In R, this can be done via the following:
+The recommended way to compute catch22 features in R is by using the native R package, `Rcatch22`, downloadable from CRAN, and is available on [the Rcatch22 Github repository](https://github.com/hendersontrent/Rcatch22). In R, it can be easily installed and run via the following:
 
 ```
 install.packages("Rcatch22")
