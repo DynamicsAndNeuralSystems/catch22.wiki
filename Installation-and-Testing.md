@@ -67,33 +67,12 @@ catch22_all(tsData)
 
 ### Rcatch22
 
-The recommended way to compute catch22 features in R is by using the native R package, Rcatch22, downloadable from CRAN, and available on [the Rcatch22 Github repository](https://github.com/hendersontrent/Rcatch22).
-
-### Manual build
-
-You may also compute catch22 features from R yourself, but note that this R wrapper only runs using GCC and was only tested on OS X. 
-This assumes your have `R` installed, the package `Rcpp` is available, and Clang is required.
-
-Copy all `.c`- and `.h`-files from `./C` to `./wrap_R/catch22/src`.
-Then go to the directory `./wrap_R` and run the following two lines while replacing `x.y` by the current version number
+The recommended way to compute catch22 features in R is by using the native R package, `Rcatch22`, downloadable from CRAN, and is available on [the Rcatch22 Github repository](https://github.com/hendersontrent/Rcatch22). In R, this can be done via the following:
 
 ```
-R CMD build catch22
-R CMD INSTALL catch22_x.y.tar.gz
-```
-
-To test if the installation was successful, navigate to `./wrap_R` in the console and run:
-
-```
-$ Rscript testing.R
-```
-
-The module is now available in `R` as `catch22`. Single functions can be accessed by their name, all functions are bundelled as `catch22_all` which can be called with a data vector `tsData` as an argument and gives back a data frame with the variables `name` for feature names and `values` for feature outputs:
-
-```
-library(catch22)
-catch22_out = catch22_all(tsData);
-print(catch22_out)
+install.packages("Rcatch22")
+library(Rcatch22
+catch22_out <- catch22_all(tsData)
 ```
 
 ## Julia
