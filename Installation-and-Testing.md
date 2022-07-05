@@ -1,82 +1,32 @@
-Installation instructions for Matlab and for compiling directly from C.
+Installation instructions (and for compiling directly from C).
 
-Notes:
-- The wrappers for Matlab and Python run using either GCC or MSVC as compiler.
 - For use in Python, we recommend [pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22) on [pip](https://pypi.org/project/pycatch22/).
 - For use in R, we recommend [Rcatch22](https://github.com/hendersontrent/Rcatch22) on CRAN.
 - For use in Julia, we recommend [catch22.jl](https://github.com/brendanjohnharris/Catch22.jl).
 
-## Python
+Notes:
+- The wrappers for Matlab and Python run using either GCC or MSVC as compiler.
 
-Installation of the Python wrapper differs slightly between Python 2 and 3:
+## Python: pycatch22
 
-### Python 3
-
-Manual installation through `distutils`
-
-```
-python3 setup_P3.py build
-python3 setup_P3.py install
-```
-
-Or using pip
+[pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22) is on [pip](https://pypi.org/project/pycatch22/).
+Installation is:
 
 ```
-pip install catch22
+pip install pycatch22
 ```
 
-### Python 2
+## R: Rcatch22
 
-Go to the directory `wrap_Python` and run
-
-```
-python setup.py build
-python setup.py install
-```
-
-or alternatively, using `pip`, go to main directory and run
-
-```
-pip install -e wrap_Python
-```
-
-### Test Python 2 and 3
-
-To test that the _catch22_ wrapper was installed successfully (NB: replace `python` with `python3` for Python 3), run:
-
-```
-$ python testing.py
-```
-
-The module is now available under the name `catch22`.
-Each feature function can be accessed individually and takes arrays as tuple or lists (not `numpy` arrays).
-E.g., for loaded data, `tsData` in Python:
-
-```python
-import catch22
-catch22.CO_f1ecac(tsData)
-```
-
-All features are bundled in the method `catch22_all`, which also accepts `numpy` arrays and gives back a dictionary containing the entries `catch22_all['names']` for feature names and `catch22_all['values']` for feature outputs.
-
-```python
-from catch22 import catch22_all
-catch22_all(tsData)
-```
-
-## R
-
-### Rcatch22
-
-The recommended way to compute catch22 features in R is by using the native R package, `Rcatch22`, downloadable from CRAN, and is available on [the Rcatch22 Github repository](https://github.com/hendersontrent/Rcatch22). In R, it can be easily installed and run via the following:
+The native R package, `Rcatch22`, is downloadable from CRAN and on [the Rcatch22 GitHub repository](https://github.com/hendersontrent/Rcatch22). Installation in R:
 
 ```
 install.packages("Rcatch22")
-library(Rcatch22
+library(Rcatch22)
 catch22_out <- catch22_all(tsData)
 ```
 
-## Julia
+## Julia: Catch22.jl
 
 Julia users can use [this Julia package](https://github.com/brendanjohnharris/Catch22.jl) to evaluate the _catch22_ feature set.
 
