@@ -1,7 +1,8 @@
-Installation instructions for Python (2 and 3), R, Matlab, and for compiling directly from C.
+Installation instructions for Matlab and for compiling directly from C.
 
 Notes:
 - The wrappers for Matlab and Python run using either GCC or MSVC as compiler.
+- For use in Python, we recommend [pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22) on [pip](https://pypi.org/project/pycatch22/).
 - For use in R, we recommend [Rcatch22](https://github.com/hendersontrent/Rcatch22) on CRAN.
 - For use in Julia, we recommend [catch22.jl](https://github.com/brendanjohnharris/Catch22.jl).
 
