@@ -44,7 +44,7 @@ Installation:
 
 ```Julia
 using Pkg
-Pkg.add(url="https://github.com/brendanjohnharris/Catch22.jl.git")
+Pkg.add("Catch22")
 using Catch22
 ```
 
