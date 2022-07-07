@@ -16,12 +16,25 @@ Installation is:
 pip install pycatch22
 ```
 
+Example usage:
+
+```python
+import pycatch22
+tsData = [1,2,4,3] # (or load more interesting data!)
+pycatch22.CO_f1ecac(tsData)
+```
+
 ## R: `Rcatch22`
 
 The native R package, `Rcatch22`, is downloadable from CRAN and on [the Rcatch22 GitHub repository](https://github.com/hendersontrent/Rcatch22). Installation in R:
 
-```
+```R
 install.packages("Rcatch22")
+```
+
+Example usage:
+
+```R
 library(Rcatch22)
 catch22_out <- catch22_all(tsData)
 ```
