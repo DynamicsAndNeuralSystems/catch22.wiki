@@ -38,7 +38,7 @@ library(Rcatch22)
 catch22_out <- catch22_all(tsData)
 ```
 
-## Julia: [`Catch22.jl`]((https://github.com/brendanjohnharris/Catch22.jl))
+## Julia: [`Catch22.jl`](https://github.com/brendanjohnharris/Catch22.jl)
 
 Installation:
 
