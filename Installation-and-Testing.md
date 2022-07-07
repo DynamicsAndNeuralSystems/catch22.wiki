@@ -7,10 +7,9 @@ Installation instructions (and for compiling directly from C).
 Notes:
 - The wrappers for Matlab and Python run using either GCC or MSVC as compiler.
 
-## Python: `pycatch22`
+## Python: [`pycatch22`](https://github.com/DynamicsAndNeuralSystems/pycatch22)
 
-[pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22) is on [pip](https://pypi.org/project/pycatch22/).
-Installation is:
+Installation via [pip](https://pypi.org/project/pycatch22/) is:
 
 ```
 pip install pycatch22
@@ -24,9 +23,9 @@ tsData = [1,2,4,3] # (or load more interesting data!)
 pycatch22.CO_f1ecac(tsData)
 ```
 
-## R: `Rcatch22`
+## R: [`Rcatch22`](https://github.com/hendersontrent/Rcatch22)
 
-The native R package, `Rcatch22`, is downloadable from CRAN and on [the Rcatch22 GitHub repository](https://github.com/hendersontrent/Rcatch22). Installation in R:
+`Rcatch22` is available on CRAN and can be installed as:
 
 ```R
 install.packages("Rcatch22")
@@ -39,9 +38,15 @@ library(Rcatch22)
 catch22_out <- catch22_all(tsData)
 ```
 
-## Julia: `Catch22.jl`
+## Julia: [`Catch22.jl`]((https://github.com/brendanjohnharris/Catch22.jl))
 
-Julia users can use [this Julia package](https://github.com/brendanjohnharris/Catch22.jl) to evaluate the _catch22_ feature set.
+Installation:
+
+```Julia
+using Pkg
+Pkg.add(url="https://github.com/brendanjohnharris/Catch22.jl.git")
+using Catch22
+```
 
 ## Matlab
 
