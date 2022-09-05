@@ -5,6 +5,7 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have been used to:
 
+- Extend shapelets for time-series classification [&#x1F4D7; Applied Sciences (2022)](https://www.mdpi.com/2076-3417/12/17/8685).
 - Extract markers of cardiometabolic disease risk from wearable device recordings [&#x1F4D7; Journal of Medical Internet Research (2022)](https://doi.org/10.2196/34669).
 - Detect earthquakes. [&#x1F4D9; arXiv (2022)](https://doi.org/10.48550/arXiv.2205.00525).
 - Predict behavioral change from physiological signals. [&#x1F4D7; sensors (2022)](https://doi.org/10.3390/s22093468).
