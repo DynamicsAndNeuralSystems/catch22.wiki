@@ -5,8 +5,10 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have been used to:
 
-- Extend shapelets for time-series classification [&#x1F4D7; Applied Sciences (2022)](https://www.mdpi.com/2076-3417/12/17/8685).
-- Extract markers of cardiometabolic disease risk from wearable device recordings [&#x1F4D7; Journal of Medical Internet Research (2022)](https://doi.org/10.2196/34669).
+- Detect dynamic electrical signatures of human breast cancer cells from voltage imaging. [&#x1F4D7; Communcations Biology (2022)](https://doi.org/10.1038/s42003-022-04077-2)
+- Screen for COVID-19 using holographic microscopy reconstructed red blood cells. [&#x1F4D7; Biomedical Optics Express (2022)](https://doi.org/10.1364/BOE.466005).
+- Extend shapelets for time-series classification. [&#x1F4D7; Applied Sciences (2022)](https://www.mdpi.com/2076-3417/12/17/8685).
+- Extract markers of cardiometabolic disease risk from wearable device recordings. [&#x1F4D7; Journal of Medical Internet Research (2022)](https://doi.org/10.2196/34669).
 - Detect earthquakes. [&#x1F4D9; arXiv (2022)](https://doi.org/10.48550/arXiv.2205.00525).
 - Predict behavioral change from physiological signals. [&#x1F4D7; sensors (2022)](https://doi.org/10.3390/s22093468).
 - Detect anomalies in cloud services, where using _catch22_ resulted in the highest performance. [&#x1F4D7; IoT (2022)](https://doi.org/10.3390/iot3010008).
