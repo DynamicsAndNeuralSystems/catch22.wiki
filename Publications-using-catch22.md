@@ -5,7 +5,8 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have been used to:
 
-- Detect dynamic electrical signatures of human breast cancer cells from voltage imaging. [&#x1F4D7; Communcations Biology (2022)](https://doi.org/10.1038/s42003-022-04077-2)
+- Comparison to ShapAAL method for sensor time-series classification. [PLoS ONE](https://doi.org/10.1371/journal.pone.0277975).
+- Detect dynamic electrical signatures of human breast cancer cells from voltage imaging. [&#x1F4D7; Communcations Biology (2022)](https://doi.org/10.1038/s42003-022-04077-2).
 - Screen for COVID-19 using holographic microscopy reconstructed red blood cells. [&#x1F4D7; Biomedical Optics Express (2022)](https://doi.org/10.1364/BOE.466005).
 - Extend shapelets for time-series classification. [&#x1F4D7; Applied Sciences (2022)](https://www.mdpi.com/2076-3417/12/17/8685).
 - Extract markers of cardiometabolic disease risk from wearable device recordings. [&#x1F4D7; Journal of Medical Internet Research (2022)](https://doi.org/10.2196/34669).
