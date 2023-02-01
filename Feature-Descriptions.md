@@ -1,5 +1,5 @@
 
-Short descriptions of each feature are provided here.
+Short descriptions of each feature are provided here, but more detailed descriptions with visual depictions of the behavior of these features is on [this GitBooks website](https://feature-based-time-series-analys.gitbook.io/catch22-features/).
 More information can be found by inspecting the C code (or inspecting the original implementation in [_hctsa_](https://github.com/benfulcher/hctsa)).
 
 ### Distribution
