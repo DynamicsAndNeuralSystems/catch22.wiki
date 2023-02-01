@@ -5,6 +5,7 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have been used to:
 
+- To track on-board diagnostics for monitoring engine operations. [&#x1F4D7; Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS (2022)](https://doi.org/10.5220/0011036400003191).
 - Generate long-term air temperature forecasts as part of explainable AI models. [&#x1F4D7; Atmospheric Research (2023)](https://doi.org/10.1016/j.atmosres.2023.106608).
 - Cluster long time series. [&#x1F4D9; arXiv (2022)](https://arxiv.org/abs/2212.06146).
 - Predict performance of time-series forecasting algorithms. [&#x1F4D7; Expert Systems with Applications (2023).](https://doi.org/10.1016/j.eswa.2022.119023).
