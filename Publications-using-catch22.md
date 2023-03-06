@@ -3,9 +3,17 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 ## Publications
 
-_catch22_ features have been used to:
+### Algorithms
 
-- To track on-board diagnostics for monitoring engine operations. [&#x1F4D7; Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS (2022)](https://doi.org/10.5220/0011036400003191).
+_catch22_ features have formed the basis of new classification algorithms:
+
+- The Canonical Interval Classifier. [&#x1F4D7; IEEE International Conference on Big Data (2020)](https://doi.org/10.1109/BigData50022.2020.9378424).
+
+### Applications
+
+_catch22_ features have been used in applications to:
+
+- Track on-board diagnostics for monitoring engine operations. [&#x1F4D7; Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS (2022)](https://doi.org/10.5220/0011036400003191).
 - Generate long-term air temperature forecasts as part of explainable AI models. [&#x1F4D7; Atmospheric Research (2023)](https://doi.org/10.1016/j.atmosres.2023.106608).
 - Cluster long time series. [&#x1F4D9; arXiv (2022)](https://arxiv.org/abs/2212.06146).
 - Predict performance of time-series forecasting algorithms. [&#x1F4D7; Expert Systems with Applications (2023).](https://doi.org/10.1016/j.eswa.2022.119023).
