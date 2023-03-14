@@ -13,6 +13,7 @@ _catch22_ features have formed the basis of new classification algorithms:
 
 _catch22_ features have been used in applications to:
 
+- Detect stress levels in real time from multiple physiological signals (heart rate, blood pressure, electrodermal activity, and respiration). [&#x1F4D7; IEEE Access (2023).](https://ieeexplore.ieee.org/abstract/document/10063853)
 - Track on-board diagnostics for monitoring engine operations. [&#x1F4D7; Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS (2022)](https://doi.org/10.5220/0011036400003191).
 - Generate long-term air temperature forecasts as part of explainable AI models. [&#x1F4D7; Atmospheric Research (2023)](https://doi.org/10.1016/j.atmosres.2023.106608).
 - Cluster long time series. [&#x1F4D9; arXiv (2022)](https://arxiv.org/abs/2212.06146).
