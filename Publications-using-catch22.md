@@ -13,6 +13,8 @@ _catch22_ features have formed the basis of new classification algorithms:
 
 _catch22_ features have been used in applications to:
 
+- Automate General Movements Assessment for Cerebral Palsy from smartphone videos. [&#x1F4D9; medRxiv (2023)](https://www.medrxiv.org/content/10.1101/2023.04.03.23288092).
+- Analyze US market price data. [&#x1F4D9; arXiv (2023)](https://arxiv.org/abs/2303.16117).
 - Detect stress levels in real time from multiple physiological signals (heart rate, blood pressure, electrodermal activity, and respiration). [&#x1F4D7; IEEE Access (2023).](https://ieeexplore.ieee.org/abstract/document/10063853)
 - Track on-board diagnostics for monitoring engine operations. [&#x1F4D7; Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS (2022)](https://doi.org/10.5220/0011036400003191).
 - Generate long-term air temperature forecasts as part of explainable AI models. [&#x1F4D7; Atmospheric Research (2023)](https://doi.org/10.1016/j.atmosres.2023.106608).
