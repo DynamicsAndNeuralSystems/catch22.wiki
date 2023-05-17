@@ -13,6 +13,9 @@ _catch22_ features have formed the basis of new classification algorithms:
 
 _catch22_ features have been used in applications to:
 
+- Active trailing edge flap system fault detection in wind turbines [&#x1F4D9; Wind Energ. Sci. Discuss. (2023)](https://doi.org/10.5194/wes-2023-24).
+- Appliance detection from very low-frequency smart meter time series [&#x1F4D9; ResearchGate (2023)](https://www.researchgate.net/profile/Adrien-Petralia-2/publication/370654257_Appliance_Detection_Using_Very_Low-Frequency_Smart_Meter_Time_Series/links/645c0b48f43b8a29ba40dd25/Appliance-Detection-Using-Very-Low-Frequency-Smart-Meter-Time-Series.pdf).
+- Distinguishing types of human breathing from motion-capture data [&#x1F4D7; algorithms (2023)](https://www.mdpi.com/1999-4893/16/5/249).
 - Automate General Movements Assessment for Cerebral Palsy from smartphone videos. [&#x1F4D9; medRxiv (2023)](https://www.medrxiv.org/content/10.1101/2023.04.03.23288092).
 - Analyze US market price data. [&#x1F4D9; arXiv (2023)](https://arxiv.org/abs/2303.16117).
 - Detect stress levels in real time from multiple physiological signals (heart rate, blood pressure, electrodermal activity, and respiration). [&#x1F4D7; IEEE Access (2023).](https://ieeexplore.ieee.org/abstract/document/10063853)
