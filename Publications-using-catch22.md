@@ -13,6 +13,8 @@ _catch22_ features have formed the basis of new classification algorithms:
 
 _catch22_ features have been used in applications to:
 
+- As part of a metalearning strategy for predicting market price movement [&#x1F4D9; Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe) (2023)](https://doi.org/10.5753/kdmile.2022.227947).
+- EEG classification using AutoML [&#x1F4D9; Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe) (2023)](https://doi.org/10.5753/kdmile.2022.227815).
 - Infer rules underlying experience of subjective liking of artwork stimuli from EEG [&#x1F4D7; PLoS ONE (2023)](https://doi.org/10.1371/journal.pone.0287513).
 - Identify methamphetamine users from EEG data [&#x1F4D9; ResearchGate (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
 - Determine the type of breathing using wireless sensors with a motion capture system [&#x1F4D7; Algorithms (2023)](https://doi.org/10.3390/a16050249).
