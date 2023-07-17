@@ -13,6 +13,8 @@ _catch22_ features have formed the basis of new classification algorithms:
 
 _catch22_ features have been used in applications to:
 
+- Demonstrate that oxygen consumption rate time-series measurements are highly predictive of cardiomyocytes differentiation outcome from human-induced pluripotent stem cells [&#x1F4D7; Biotechnology and Bioengineering (2023)](https://doi.org/10.1002/bit.28489).
+- Video-based approach for human exercise classification [&#x1F4D9; arXiv (2023)](https://arxiv.org/abs/2307.04516).
 - As part of a metalearning strategy for predicting market price movement [&#x1F4D9; Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe) (2023)](https://doi.org/10.5753/kdmile.2022.227947).
 - EEG classification using AutoML [&#x1F4D9; Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe) (2023)](https://doi.org/10.5753/kdmile.2022.227815).
 - Infer rules underlying experience of subjective liking of artwork stimuli from EEG [&#x1F4D7; PLoS ONE (2023)](https://doi.org/10.1371/journal.pone.0287513).
