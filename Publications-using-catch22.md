@@ -5,14 +5,18 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 ### Algorithms
 
-_catch22_ features have formed the basis of new classification algorithms:
+_catch22_ features have formed the basis of new algorithms:
 
-- The Canonical Interval Classifier. [&#x1F4D7; IEEE International Conference on Big Data (2020)](https://doi.org/10.1109/BigData50022.2020.9378424).
+- The canonical interval time-series classifier. [&#x1F4D7; IEEE International Conference on Big Data (2020)](https://doi.org/10.1109/BigData50022.2020.9378424).
+- A new method to reduce the complexity of feature-based explanations. [&#x1F4D7; Information Fusion (2023)](https://doi.org/10.1016/j.inffus.2023.101955).
+
 
 ### Applications
 
 _catch22_ features have been used in applications to:
 
+- Classify advertising engagement using affect and physiological signals of heart rate, electrodermal activity, pupil dilation, and skin temperature [&#x1F4D7; Sensors (2023)](https://doi.org/10.3390/s23156916).
+- Evaluate similarity of synthetically generated peripheral nerve signals [&#x1F4D7; 10th International IEEE/EMBS Conference on Neural Engineering (NER) (2021)](https://ieeexplore.ieee.org/abstract/document/9441284).
 - Demonstrate that oxygen consumption rate time-series measurements are highly predictive of cardiomyocytes differentiation outcome from human-induced pluripotent stem cells [&#x1F4D7; Biotechnology and Bioengineering (2023)](https://doi.org/10.1002/bit.28489).
 - Video-based approach for human exercise classification [&#x1F4D9; arXiv (2023)](https://arxiv.org/abs/2307.04516).
 - As part of a metalearning strategy for predicting market price movement [&#x1F4D9; Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe) (2023)](https://doi.org/10.5753/kdmile.2022.227947).
