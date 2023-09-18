@@ -15,6 +15,8 @@ _catch22_ features have formed the basis of new algorithms:
 
 _catch22_ features have been used in applications to:
 
+- Classify human exercises using wearable sensors and video data [&#x1F4D7; Joint European Conference on Machine Learning and Knowledge Discovery in Databases](https://doi.org/10.1007/978-3-031-43427-3_19).
+- Compare and cluster long time series [&#x1F4D7; 2022 IEEE International Conference on Knowledge Graph (ICKG)](https://doi.org/10.1109/ICKG55886.2022.00013).
 - Classify advertising engagement using affect and physiological signals of heart rate, electrodermal activity, pupil dilation, and skin temperature [&#x1F4D7; Sensors (2023)](https://doi.org/10.3390/s23156916).
 - Evaluate similarity of synthetically generated peripheral nerve signals [&#x1F4D7; 10th International IEEE/EMBS Conference on Neural Engineering (NER) (2021)](https://ieeexplore.ieee.org/abstract/document/9441284).
 - Demonstrate that oxygen consumption rate time-series measurements are highly predictive of cardiomyocytes differentiation outcome from human-induced pluripotent stem cells [&#x1F4D7; Biotechnology and Bioengineering (2023)](https://doi.org/10.1002/bit.28489).
