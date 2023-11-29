@@ -38,7 +38,7 @@ _catch22_ features have been used in applications to:
 - Demonstrate that oxygen consumption rate time-series measurements are highly predictive of cardiomyocytes differentiation outcome from human-induced pluripotent stem cells [&#x1F4D7; Biotechnology and Bioengineering (2023)](https://doi.org/10.1002/bit.28489).
 - Detect dynamic electrical signatures of human breast cancer cells from voltage imaging. [&#x1F4D7; Communcations Biology (2022)](https://doi.org/10.1038/s42003-022-04077-2).
 - Screen for COVID-19 using holographic microscopy reconstructed red blood cells. [&#x1F4D7; Biomedical Optics Express (2022)](https://doi.org/10.1364/BOE.466005).
-- Understand influences on the dynamics of tree motion. [&#x1F4D9; Biogeosciences (2021)](https://doi.org/10.5194/bg-18-4059-2021).
+- Understand influences on the dynamics of tree motion. [&#x1F4D7; Biogeosciences (2021)](https://doi.org/10.5194/bg-18-4059-2021).
 
 #### Industry and energy
 
