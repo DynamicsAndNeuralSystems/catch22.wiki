@@ -30,7 +30,6 @@ _catch22_ features have been used in applications to:
 - Comparison to ShapAAL method for sensor time-series classification. [&#x1F4D7; _PLoS ONE_ (2022)](https://doi.org/10.1371/journal.pone.0277975).
 - Extract markers of cardiometabolic disease risk from wearable device recordings. [&#x1F4D7; _Journal of Medical Internet Research_ (2022)](https://doi.org/10.2196/34669).
 - Predict behavioral change from physiological signals. [&#x1F4D7; _Sensors_ (2022)](https://doi.org/10.3390/s22093468).
-- Quantify consumer wearable time series in free-living states to predict cardiometabolic disease risk. [&#x1F4D9; _medRxiv_ (2021)](https://doi.org/10.1101/2021.10.29.21265547 ).
 - Estimate objective pain intensity using _catch22_ features computed from physiological sensors, paving the way for developing a wearable pain measurement device. [&#x1F4D7; _PLoS ONE_ (2021)](https://doi.org/10.1371/journal.pone.0254108).
 
 #### Biology, neuroscience, pathology, and ecology
