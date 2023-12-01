@@ -44,7 +44,7 @@ _catch22_ features have been used in applications to:
 
 #### Industry and energy
 
-- Detect fraud from smart meters [_Journal of Internet Services and Applications_ (2023)]().
+- Detect fraud from smart meters [_Journal of Internet Services and Applications_ (2023)](https://doi.org/10.5753/jisa.2023.3077).
 - Appliance detection from very low-frequency smart meter time series [&#x1F4D9; _ResearchGate_ (2023)](https://www.researchgate.net/profile/Adrien-Petralia-2/publication/370654257_Appliance_Detection_Using_Very_Low-Frequency_Smart_Meter_Time_Series/links/645c0b48f43b8a29ba40dd25/Appliance-Detection-Using-Very-Low-Frequency-Smart-Meter-Time-Series.pdf).
 - Track on-board diagnostics for monitoring engine operations. [&#x1F4D7; _Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS_ (2022)](https://doi.org/10.5220/0011036400003191).
 - Detect anomalies in cloud services, where using _catch22_ resulted in the highest performance. [&#x1F4D7; _IoT_ (2022)](https://doi.org/10.3390/iot3010008).
