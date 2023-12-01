@@ -18,6 +18,8 @@ _catch22_ features have been used in applications to:
 
 #### Physiological and other sensors
 
+- Classify hyperkinetic, tonic, and tonic-clonic seizures using unsupervised clustering of video signals. [&#x1F4D7; Frontiers in Neurology (2023)](https://www.frontiersin.org/articles/10.3389/fneur.2023.1270482/full).
+- Estimate pain intensity from physiological sensors. [&#x1F4D9; arXiv (2023)](https://arxiv.org/abs/2311.08569).
 - Classify human exercises using wearable sensors and video data [&#x1F4D7; Joint European Conference on Machine Learning and Knowledge Discovery in Databases](https://doi.org/10.1007/978-3-031-43427-3_19).
 - Classify advertising engagement using affect and physiological signals of heart rate, electrodermal activity, pupil dilation, and skin temperature [&#x1F4D7; Sensors (2023)](https://doi.org/10.3390/s23156916).
 - Video-based approach for human exercise classification [&#x1F4D9; arXiv (2023)](https://arxiv.org/abs/2307.04516).
