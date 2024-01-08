@@ -7,8 +7,9 @@ Please get in touch by [email](mailto:ben.d.fulcher@gmail.com) if we've missed a
 
 _catch22_ features have formed the basis of new algorithms:
 
-- The canonical interval time-series classifier. [&#x1F4D7; _IEEE International Conference on Big Data_ (2020)](https://doi.org/10.1109/BigData50022.2020.9378424).
+- As a basis for developing semi-synthetic time series to understand algorithm performance [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2312.01344).
 - A new method to reduce the complexity of feature-based explanations. [&#x1F4D7; _Information Fusion_ (2023)](https://doi.org/10.1016/j.inffus.2023.101955).
+- The canonical interval time-series classifier. [&#x1F4D7; _IEEE International Conference on Big Data_ (2020)](https://doi.org/10.1109/BigData50022.2020.9378424).
 
 
 ### Applications
@@ -41,9 +42,11 @@ _catch22_ features have been used in applications to:
 - Screen for COVID-19 using holographic microscopy reconstructed red blood cells. [&#x1F4D7; _Biomedical Optics Express_ (2022)](https://doi.org/10.1364/BOE.466005).
 - Understand influences on the dynamics of tree motion. [&#x1F4D7; _Biogeosciences_ (2021)](https://doi.org/10.5194/bg-18-4059-2021).
 
-#### Industry and energy
+#### Industry, energy, and chemistry
 
-- Detect fraud from smart meters [_Journal of Internet Services and Applications_ (2023)](https://doi.org/10.5753/jisa.2023.3077).
+- Compare the influence of imputation strategies for classfying household devices from electricity usage. [&#x1F4D7; _2023 Tenth International Conference on Social Networks Analysis, Management and Security (SNAMS)_ (2024)](https://doi.org/10.1109/SNAMS60348.2023.10375473).
+- Detect chemical analytes from chemiresistive hardware sensor arrays [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2312.09871).
+- Detect fraud from smart meters [&#x1F4D7; _Journal of Internet Services and Applications_ (2023)](https://doi.org/10.5753/jisa.2023.3077).
 - Appliance detection from very low-frequency smart meter time series [&#x1F4D9; _ResearchGate_ (2023)](https://www.researchgate.net/profile/Adrien-Petralia-2/publication/370654257_Appliance_Detection_Using_Very_Low-Frequency_Smart_Meter_Time_Series/links/645c0b48f43b8a29ba40dd25/Appliance-Detection-Using-Very-Low-Frequency-Smart-Meter-Time-Series.pdf).
 - Track on-board diagnostics for monitoring engine operations. [&#x1F4D7; _Proceedings of the 8th International Conference on Vehicle Technology and Intelligent Transport Systems - VEHITS_ (2022)](https://doi.org/10.5220/0011036400003191).
 - Detect anomalies in cloud services, where using _catch22_ resulted in the highest performance. [&#x1F4D7; _IoT_ (2022)](https://doi.org/10.3390/iot3010008).
