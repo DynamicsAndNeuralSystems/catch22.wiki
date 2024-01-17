@@ -35,6 +35,7 @@ _catch22_ features have been used in applications to:
 
 #### Biology, neuroscience, pathology, and ecology
 
+- Predict when an individual patient can switch from intravenous to oral antibiotic treatment from routinely collected clinical parameters from over 10,000 intensive care unit stays. [_Nature Communications_ (2024)](https://doi.org/10.1038/s41467-024-44740-2).
 - Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D7; _eLife_ (2023)](https://elifesciences.org/articles/86695).
 - Evaluate similarity of synthetically generated peripheral nerve signals [&#x1F4D7; _10th International IEEE/EMBS Conference on Neural Engineering (NER)_ (2021)](https://ieeexplore.ieee.org/abstract/document/9441284).
 - Demonstrate that oxygen consumption rate time-series measurements are highly predictive of cardiomyocytes differentiation outcome from human-induced pluripotent stem cells [&#x1F4D7; _Biotechnology and Bioengineering_ (2023)](https://doi.org/10.1002/bit.28489).
