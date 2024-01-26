@@ -35,7 +35,8 @@ _catch22_ features have been used in applications to:
 
 #### Biology, neuroscience, pathology, and ecology
 
-- Predict when an individual patient can switch from intravenous to oral antibiotic treatment from routinely collected clinical parameters from over 10,000 intensive care unit stays. [_Nature Communications_ (2024)](https://doi.org/10.1038/s41467-024-44740-2).
+- Distinguish chemical stimuli from C. elegans chemosensory system recordings. [&#x1F4D9; _bioRxiv_ (2024)](https://doi.org/10.1101/2024.01.14.575365).
+- Predict when an individual patient can switch from intravenous to oral antibiotic treatment from routinely collected clinical parameters from over 10,000 intensive care unit stays. [&#x1F4D7; _Nature Communications_ (2024)](https://doi.org/10.1038/s41467-024-44740-2).
 - Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D7; _eLife_ (2023)](https://elifesciences.org/articles/86695).
 - Evaluate similarity of synthetically generated peripheral nerve signals [&#x1F4D7; _10th International IEEE/EMBS Conference on Neural Engineering (NER)_ (2021)](https://ieeexplore.ieee.org/abstract/document/9441284).
 - Demonstrate that oxygen consumption rate time-series measurements are highly predictive of cardiomyocytes differentiation outcome from human-induced pluripotent stem cells [&#x1F4D7; _Biotechnology and Bioengineering_ (2023)](https://doi.org/10.1002/bit.28489).
@@ -45,7 +46,9 @@ _catch22_ features have been used in applications to:
 
 #### Industry, energy, and chemistry
 
+- Detect edge flag faults in wind turbines. [&#x1F4D7; _Wind Energ. Sci. Discuss._ (2023)](https://doi.org/10.5194/wes-9-181-2024).
 - Compare the influence of imputation strategies for classfying household devices from electricity usage. [&#x1F4D7; _2023 Tenth International Conference on Social Networks Analysis, Management and Security (SNAMS)_ (2024)](https://doi.org/10.1109/SNAMS60348.2023.10375473).
+- Active trailing edge flap system fault detection in wind turbines [&#x1F4D7; _Wind Energ. Sci. Discuss._ (2023)](https://doi.org/10.5194/wes-2023-24).
 - Detect chemical analytes from chemiresistive hardware sensor arrays [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2312.09871).
 - Detect fraud from smart meters [&#x1F4D7; _Journal of Internet Services and Applications_ (2023)](https://doi.org/10.5753/jisa.2023.3077).
 - Appliance detection from very low-frequency smart meter time series [&#x1F4D9; _ResearchGate_ (2023)](https://www.researchgate.net/profile/Adrien-Petralia-2/publication/370654257_Appliance_Detection_Using_Very_Low-Frequency_Smart_Meter_Time_Series/links/645c0b48f43b8a29ba40dd25/Appliance-Detection-Using-Very-Low-Frequency-Smart-Meter-Time-Series.pdf).
@@ -61,7 +64,6 @@ _catch22_ features have been used in applications to:
 
 #### Meteorology and astronomy
 
-- Active trailing edge flap system fault detection in wind turbines [&#x1F4D7; _Wind Energ. Sci. Discuss._ (2023)](https://doi.org/10.5194/wes-2023-24).
 - Generate long-term air temperature forecasts as part of explainable AI models. [&#x1F4D7; _Atmospheric Research_ (2023)](https://doi.org/10.1016/j.atmosres.2023.106608).
 - Detect earthquakes. [&#x1F4D9; _arXiv_ (2022)](https://doi.org/10.48550/arXiv.2205.00525).
 - Classify exoplanets using _catch22_ features extracted from their light curves. [&#x1F4D9; Student dissertation (2019)](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-385690).
