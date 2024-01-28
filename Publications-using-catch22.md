@@ -35,6 +35,7 @@ _catch22_ features have been used in applications to:
 
 #### Biology, neuroscience, pathology, and ecology
 
+- Predict the incidence trends of infectious diseases. [_BMC Bioinformatics_ (2024)](https://doi.org/10.1186/s12859-023-05621-5).
 - Distinguish chemical stimuli from C. elegans chemosensory system recordings. [&#x1F4D9; _bioRxiv_ (2024)](https://doi.org/10.1101/2024.01.14.575365).
 - Predict when an individual patient can switch from intravenous to oral antibiotic treatment from routinely collected clinical parameters from over 10,000 intensive care unit stays. [&#x1F4D7; _Nature Communications_ (2024)](https://doi.org/10.1038/s41467-024-44740-2).
 - Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D7; _eLife_ (2023)](https://elifesciences.org/articles/86695).
