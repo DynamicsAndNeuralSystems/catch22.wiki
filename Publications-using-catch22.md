@@ -69,14 +69,16 @@ _catch22_ features have been used in applications to:
 - Detect earthquakes. [&#x1F4D9; _arXiv_ (2022)](https://doi.org/10.48550/arXiv.2205.00525).
 - Classify exoplanets using _catch22_ features extracted from their light curves. [&#x1F4D9; Student dissertation (2019)](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-385690).
 
-#### Finance
+#### Finance and databases
 
+- Representations for time series in database management systems, such as Apache IoTDB, InfluxDB, OpenTSDB. [&#x1F4D9; _The VLDB Journal_ (2024)](https://doi.org/10.1007/s00778-024-00840-5).
 - As part of a metalearning strategy for predicting market price movement [&#x1F4D9; _Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe)_ (2023)](https://doi.org/10.5753/kdmile.2022.227947).
 - Analyze US market price data. [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2303.16117).
 - Capture meaningful properties of financial time series (performance is lower than using domain features). [&#x1F4D9; _Working Papers REM_](https://EconPapers.repec.org/RePEc:ise:remwps:wp01852021).
 
 #### General
 
+- To understand dataset differences in evaluating foundation models for probabilistic time-series forecasting [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2310.08278).
 - Predict performance of time-series forecasting algorithms. [&#x1F4D7; _Expert Systems with Applications_ (2023).](https://doi.org/10.1016/j.eswa.2022.119023).
 - Compare and cluster long time series [&#x1F4D7; _IEEE International Conference on Knowledge Graph (ICKG)_ (2022)](https://doi.org/10.1109/ICKG55886.2022.00013).
 - Cluster long time series. [&#x1F4D9; _arXiv_ (2022)](https://arxiv.org/abs/2212.06146).
