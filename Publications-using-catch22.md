@@ -47,6 +47,7 @@ _catch22_ features have been used in applications to:
 
 #### Industry, energy, and chemistry
 
+- Component identification for intelligent devices. [&#x1F4D9; _2023 IEEE International Conference on Data Mining Workshops (ICDMW)_](https://doi.org/10.1109/ICDMW60847.2023.00077).
 - Detect edge flag faults in wind turbines. [&#x1F4D7; _Wind Energ. Sci. Discuss._ (2023)](https://doi.org/10.5194/wes-9-181-2024).
 - Compare the influence of imputation strategies for classfying household devices from electricity usage. [&#x1F4D7; _2023 Tenth International Conference on Social Networks Analysis, Management and Security (SNAMS)_ (2024)](https://doi.org/10.1109/SNAMS60348.2023.10375473).
 - Active trailing edge flap system fault detection in wind turbines [&#x1F4D7; _Wind Energ. Sci. Discuss._ (2023)](https://doi.org/10.5194/wes-2023-24).
@@ -78,6 +79,9 @@ _catch22_ features have been used in applications to:
 
 #### General
 
+- As a new algorithm fusing _catch22_ and the Matrix Profile, showing that the resulting the proposed C22MP is a state-of-the-art anomaly detector. [&#x1F4D9; _2023 IEEE International Conference on Data Mining (ICDM)_ (2023)](https://doi.org/10.1109/ICDM58522.2023.00066).
+- To compare performance on robust learning of noisy time-series collections. [&#x1F4D9; _arXiv_ (2024)](https://arxiv.org/abs/2402.14081v1).
+- As part of an improved deep forest model for time-series classification. [&#x1F4D7; _ Neural Process Lett_ (2024)](https://doi.org/10.1007/s11063-024-11531-1).
 - To understand dataset differences in evaluating foundation models for probabilistic time-series forecasting [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2310.08278).
 - Predict performance of time-series forecasting algorithms. [&#x1F4D7; _Expert Systems with Applications_ (2023).](https://doi.org/10.1016/j.eswa.2022.119023).
 - Compare and cluster long time series [&#x1F4D7; _IEEE International Conference on Knowledge Graph (ICKG)_ (2022)](https://doi.org/10.1109/ICKG55886.2022.00013).
