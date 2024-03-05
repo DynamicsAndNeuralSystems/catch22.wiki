@@ -60,6 +60,7 @@ _catch22_ features have been used in applications to:
 
 #### Neuroimaging
 
+- EEG Signal Classification using Genetic Programming-based AutoML [&#x1F4D9; _Journal of Information and Data Management_ (2024)](https://doi.org/10.5753/jidm.2024.3369 ).
 - EEG classification using AutoML [&#x1F4D9; _Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe)_ (2023)](https://doi.org/10.5753/kdmile.2022.227815).
 - Infer rules underlying experience of subjective liking of artwork stimuli from EEG [&#x1F4D7; _PLoS ONE_ (2023)](https://doi.org/10.1371/journal.pone.0287513).
 - Identify methamphetamine users from EEG data [&#x1F4D9; _ResearchGate_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
@@ -72,6 +73,7 @@ _catch22_ features have been used in applications to:
 
 #### Finance and databases
 
+- As part of an algorithm for metalearning to predict movement of financial markets. [&#x1F4D9; _Journal of Information and Data Management_ (2024)](https://doi.org/10.5753/jidm.2024.3371).
 - Representations for time series in database management systems, such as Apache IoTDB, InfluxDB, OpenTSDB. [&#x1F4D9; _The VLDB Journal_ (2024)](https://doi.org/10.1007/s00778-024-00840-5).
 - As part of a metalearning strategy for predicting market price movement [&#x1F4D9; _Anais do Symposium on Knowledge Discovery, Mining and Learning (KDMiLe)_ (2023)](https://doi.org/10.5753/kdmile.2022.227947).
 - Analyze US market price data. [&#x1F4D9; _arXiv_ (2023)](https://arxiv.org/abs/2303.16117).
